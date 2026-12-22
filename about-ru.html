@@ -124,6 +124,8 @@
       @media (max-width: 860px) { .menu-btn { display: inline-flex; } nav { flex-wrap: wrap; } .lang-sw { display: none !important; } }
       .mm-lang { display: flex; align-items: center; gap: 10px; padding: 6px 4px 12px; font-size: 15px; border-bottom: 1px solid #EFE6D8; }
       @media (min-width: 861px) { .mobile-menu { display: none !important; } }
+    .navlink { white-space: nowrap; }
+      @media (min-width: 861px) and (max-width: 1400px) { nav .hide-mobile { display: none !important; } .menu-btn { display: inline-flex !important; } nav { flex-wrap: wrap; } .lang-sw { display: none !important; } .mobile-menu:not([hidden]) { display: flex !important; } }
     </style>
     <script>
       (function () {
