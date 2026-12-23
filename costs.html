@@ -54,6 +54,9 @@
     .stat-num { font-size: 32px !important; }
     nav { padding: 14px 18px !important; gap: 12px; }
   }
+  .navlink { white-space: nowrap; } .nav-cta { white-space: nowrap; }
+  @media (max-width: 1480px) { .nav-cta { display: none !important; } }
+  @media (min-width: 861px) and (max-width: 1200px) { nav .hide-mobile { display: none !important; } .menu-btn { display: inline-flex !important; } nav { flex-wrap: wrap; } .lang-sw { display: none !important; } .mobile-menu:not([hidden]) { display: flex !important; } }
 </style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Costs & Payment — Bonavia Health", "description": "How hospital costs, deposits and Bonavia Health's coordination fee work for treatment in China.", "url": "https://bonaviahealth.org/costs.html", "inLanguage": "en"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does treatment in China cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the treatment and hospital. Care in China is often much less expensive than in North America or Western Europe. International departments cost more than regular departments, but offer English-speaking staff and faster service. We obtain real estimates for your case."}}, {"@type": "Question", "name": "Is a deposit required?", "acceptedAnswer": {"@type": "Answer", "text": "Chinese hospitals usually ask for an advance deposit for inpatient treatment and surgery. The amount depends on the hospital and treatment plan, and the final bill is settled against it."}}, {"@type": "Question", "name": "Does my insurance cover treatment in China?", "acceptedAnswer": {"@type": "Answer", "text": "Some international health insurance plans do; many local plans do not. Send us your policy and we will help you ask the right questions."}}, {"@type": "Question", "name": "What if the final bill is higher than the estimate?", "acceptedAnswer": {"@type": "Answer", "text": "Treatment plans can change. We explain any changes to you and help you understand the final bill."}}, {"@type": "Question", "name": "How do I pay?", "acceptedAnswer": {"@type": "Answer", "text": "Hospitals accept different methods, such as international bank cards, bank transfer, or Alipay or WeChat Pay linked to a foreign card. We confirm the hospital's options in advance."}}]}]</script>
 </head>
@@ -69,6 +72,7 @@
       <span style="font-family: 'Newsreader', serif; font-size: 19px; font-weight: 600; color: #241C14; white-space: nowrap;">Bonavia Health</span>
     </a>
     <div class="hide-mobile" style="display: flex; align-items: center; gap: 28px;">
+      <a class="navlink" data-home="1" href="index.html" style="font-size: 14.5px;">Home</a>
       <a class="navlink" href="index.html#services" style="font-size: 14.5px;">Services</a>
       <a class="navlink" href="hospitals.html" style="font-size: 14.5px;">Hospitals</a>
       <a class="navlink" href="process.html" style="font-size: 14.5px;">How It Works</a>

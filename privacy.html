@@ -38,6 +38,8 @@
   section b { color: #241C14; font-weight: 600; }
   nav { display: flex; align-items: center; justify-content: space-between; padding: 20px 56px; border-bottom: 1px solid #EAE0D2; background: #FBF7F1; gap: 16px; flex-wrap: wrap; }
   @media (max-width: 860px) { nav { padding: 16px 20px; } main h1 { font-size: 32px; } }
+  .navlink { white-space: nowrap; } .nav-cta { white-space: nowrap; }
+  @media (max-width: 1480px) { .nav-cta { display: none !important; } }
 </style>
 </head>
 <body>
@@ -50,7 +52,8 @@
       <div style="display: flex; align-items: center; gap: 8px;">
         <span style="color: #B9622F; font-weight: 600;">EN</span>
         <span style="color: #D8C7AE;">/</span>
-        <a class="navlink" href="privacy-ru.html" style="color: #8C7A62;">RU</a>
+        <a class="navlink" data-home="1" href="index.html" style="color: #8C7A62;">Home</a>
+      <a class="navlink" href="privacy-ru.html" style="color: #8C7A62;">RU</a>
         <span style="color: #D8C7AE;">/</span>
         <a class="navlink" href="privacy-fr.html" style="color: #8C7A62;">FR</a>
         <span style="color: #D8C7AE;">/</span>

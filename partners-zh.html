@@ -54,6 +54,9 @@
     .stat-num { font-size: 32px !important; }
     nav { padding: 14px 18px !important; gap: 12px; }
   }
+  .navlink { white-space: nowrap; } .nav-cta { white-space: nowrap; }
+  @media (max-width: 1480px) { .nav-cta { display: none !important; } }
+  @media (min-width: 861px) and (max-width: 1200px) { nav .hide-mobile { display: none !important; } .menu-btn { display: inline-flex !important; } nav { flex-wrap: wrap; } .lang-sw { display: none !important; } .mobile-menu:not([hidden]) { display: flex !important; } }
 </style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "合作伙伴 — 诊所、保险公司与机构合作 | 康程跨境医疗 Bonavia Health", "description": "与康程跨境医疗合作,为您的患者或客户安排在中国的专科诊疗:海外诊所与医生、保险及救援公司、旅行与医疗旅游机构、企业和患者组织。", "url": "https://bonaviahealth.org/partners-zh.html", "inLanguage": "zh"}]</script>
 </head>
@@ -69,6 +72,7 @@
       <span style="font-family: 'Noto Serif SC', serif; font-size: 18px; font-weight: 600; color: #241C14; white-space: nowrap;">康程跨境医疗 <span class="hide-mobile" style="font-size: 13px; font-weight: 500; color: #8C7A62;">Bonavia Health</span></span>
     </a>
     <div class="hide-mobile" style="display: flex; align-items: center; gap: 28px;">
+      <a class="navlink" data-home="1" href="zh.html" style="font-size: 14.5px;">首页</a>
       <a class="navlink" href="zh.html#services" style="font-size: 14.5px;">服务项目</a>
       <a class="navlink" href="hospitals-zh.html" style="font-size: 14.5px;">试点医院</a>
       <a class="navlink" href="process-zh.html" style="font-size: 14.5px;">服务流程</a>
