@@ -51,3 +51,5 @@ Key facts:
 - [Services and pricing](https://bonaviahealth.org/pricing.html)
 - [For partners: clinics, agencies, insurers](https://bonaviahealth.org/partners.html)
 - Telegram / WhatsApp / WeChat: +86 180 2403 6999
+
+- [Sample case review report (fictional example)](https://bonaviahealth.org/sample-report.html)
