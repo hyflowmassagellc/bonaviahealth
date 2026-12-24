@@ -150,6 +150,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bonaviahealth.org/blog/health-checkup-china.html"/>
   </url>
   <url>
+    <loc>https://bonaviahealth.org/blog/bencao-gangmu.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bonaviahealth.org/blog/bencao-gangmu.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bonaviahealth.org/blog/bencao-gangmu-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bonaviahealth.org/blog/bencao-gangmu.html"/>
+  </url>
+  <url>
+    <loc>https://bonaviahealth.org/blog/bencao-gangmu-ru.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bonaviahealth.org/blog/bencao-gangmu.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bonaviahealth.org/blog/bencao-gangmu-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bonaviahealth.org/blog/bencao-gangmu.html"/>
+  </url>
+  <url>
+    <loc>https://bonaviahealth.org/blog/boao-lecheng.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bonaviahealth.org/blog/boao-lecheng.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bonaviahealth.org/blog/boao-lecheng-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bonaviahealth.org/blog/boao-lecheng.html"/>
+  </url>
+  <url>
+    <loc>https://bonaviahealth.org/blog/boao-lecheng-ru.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bonaviahealth.org/blog/boao-lecheng.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://bonaviahealth.org/blog/boao-lecheng-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bonaviahealth.org/blog/boao-lecheng.html"/>
+  </url>
+  <url>
     <loc>https://bonaviahealth.org/about.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://bonaviahealth.org/about.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://bonaviahealth.org/about-ru.html"/>
